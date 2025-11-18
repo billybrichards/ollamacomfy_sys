@@ -1,0 +1,3028 @@
+{
+  "id": "2a18f416-fceb-4361-a38e-0c71cd795420",
+  "revision": 0,
+  "last_node_id": 143,
+  "last_link_id": 226,
+  "nodes": [
+    {
+      "id": 71,
+      "type": "CLIPLoader",
+      "pos": [
+        -82.58971398219094,
+        412.5112090843678
+      ],
+      "size": [
+        346.391845703125,
+        106
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 4,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "slot_index": 0,
+          "links": [
+            141,
+            160
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.45",
+        "Node name for S&R": "CLIPLoader",
+        "models": [
+          {
+            "name": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+            "directory": "text_encoders"
+          }
+        ]
+      },
+      "widgets_values": [
+        "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+        "wan",
+        "default"
+      ]
+    },
+    {
+      "id": 73,
+      "type": "VAELoader",
+      "pos": [
+        -82.58971398219094,
+        572.5112090843678
+      ],
+      "size": [
+        344.731689453125,
+        59.98149108886719
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 4,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "slot_index": 0,
+          "links": [
+            158
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.45",
+        "Node name for S&R": "VAELoader",
+        "models": [
+          {
+            "name": "wan_2.1_vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/vae/wan_2.1_vae.safetensors",
+            "directory": "vae"
+          }
+        ]
+      },
+      "widgets_values": [
+        "wan_2.1_vae.safetensors"
+      ]
+    },
+    {
+      "id": 90,
+      "type": "CLIPLoader",
+      "pos": [
+        111.43084667265711,
+        2294.054296432712
+      ],
+      "size": [
+        346.391845703125,
+        106
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 4,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "slot_index": 0,
+          "links": [
+            164,
+            178
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.45",
+        "Node name for S&R": "CLIPLoader",
+        "models": [
+          {
+            "name": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+            "directory": "text_encoders"
+          }
+        ]
+      },
+      "widgets_values": [
+        "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+        "wan",
+        "default"
+      ]
+    },
+    {
+      "id": 92,
+      "type": "VAELoader",
+      "pos": [
+        111.43084667265711,
+        2454.0542964327115
+      ],
+      "size": [
+        344.731689453125,
+        59.98149108886719
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 4,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "slot_index": 0,
+          "links": [
+            176
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.45",
+        "Node name for S&R": "VAELoader",
+        "models": [
+          {
+            "name": "wan_2.1_vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/vae/wan_2.1_vae.safetensors",
+            "directory": "vae"
+          }
+        ]
+      },
+      "widgets_values": [
+        "wan_2.1_vae.safetensors"
+      ]
+    },
+    {
+      "id": 94,
+      "type": "ModelSamplingSD3",
+      "pos": [
+        711.4308466726576,
+        2144.054296432712
+      ],
+      "size": [
+        210,
+        58
+      ],
+      "flags": {},
+      "order": 29,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 166
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            167
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.45",
+        "Node name for S&R": "ModelSamplingSD3"
+      },
+      "widgets_values": [
+        8
+      ]
+    },
+    {
+      "id": 101,
+      "type": "UNETLoader",
+      "pos": [
+        101.4308466726571,
+        2034.0542964327112
+      ],
+      "size": [
+        346.7470703125,
+        82
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 4,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            165
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.45",
+        "Node name for S&R": "UNETLoader",
+        "models": [
+          {
+            "name": "wan2.2_t2v_high_noise_14B_fp8_scaled.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/diffusion_models/wan2.2_t2v_high_noise_14B_fp8_scaled.safetensors",
+            "directory": "diffusion_models"
+          }
+        ]
+      },
+      "widgets_values": [
+        "wan2.2_t2v_high_noise_14B_fp8_scaled.safetensors",
+        "default"
+      ]
+    },
+    {
+      "id": 102,
+      "type": "UNETLoader",
+      "pos": [
+        101.4308466726571,
+        2164.054296432712
+      ],
+      "size": [
+        346.7470703125,
+        82
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 4,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            166
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.45",
+        "Node name for S&R": "UNETLoader",
+        "models": [
+          {
+            "name": "wan2.2_t2v_low_noise_14B_fp8_scaled.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/diffusion_models/wan2.2_t2v_low_noise_14B_fp8_scaled.safetensors",
+            "directory": "diffusion_models"
+          }
+        ]
+      },
+      "widgets_values": [
+        "wan2.2_t2v_low_noise_14B_fp8_scaled.safetensors",
+        "default"
+      ]
+    },
+    {
+      "id": 83,
+      "type": "LoraLoaderModelOnly",
+      "pos": [
+        317.4102860178089,
+        162.51120908436778
+      ],
+      "size": [
+        280,
+        82
+      ],
+      "flags": {},
+      "order": 35,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 209
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            152
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.49",
+        "Node name for S&R": "LoraLoaderModelOnly",
+        "models": [
+          {
+            "name": "wan2.2_t2v_lightx2v_4steps_lora_v1.1_high_noise.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/loras/wan2.2_t2v_lightx2v_4steps_lora_v1.1_high_noise.safetensors",
+            "directory": "loras"
+          }
+        ]
+      },
+      "widgets_values": [
+        "wan2.2_t2v_lightx2v_4steps_lora_v1.1_high_noise.safetensors",
+        1.0000000000000002
+      ]
+    },
+    {
+      "id": 85,
+      "type": "LoraLoaderModelOnly",
+      "pos": [
+        317.4102860178089,
+        302.5112090843678
+      ],
+      "size": [
+        280,
+        82
+      ],
+      "flags": {},
+      "order": 36,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 211
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            156
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.49",
+        "Node name for S&R": "LoraLoaderModelOnly",
+        "models": [
+          {
+            "name": "wan2.2_t2v_lightx2v_4steps_lora_v1.1_low_noise.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/loras/wan2.2_t2v_lightx2v_4steps_lora_v1.1_low_noise.safetensors",
+            "directory": "loras"
+          }
+        ]
+      },
+      "widgets_values": [
+        "wan2.2_t2v_lightx2v_4steps_lora_v1.1_low_noise.safetensors",
+        1.0000000000000002
+      ]
+    },
+    {
+      "id": 86,
+      "type": "ModelSamplingSD3",
+      "pos": [
+        607.410286017809,
+        302.5112090843678
+      ],
+      "size": [
+        210,
+        58
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 43,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 156
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            183
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.45",
+        "Node name for S&R": "ModelSamplingSD3"
+      },
+      "widgets_values": [
+        5.000000000000001
+      ]
+    },
+    {
+      "id": 82,
+      "type": "ModelSamplingSD3",
+      "pos": [
+        607.410286017809,
+        162.51120908436778
+      ],
+      "size": [
+        210,
+        60
+      ],
+      "flags": {},
+      "order": 42,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 152
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            181
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.45",
+        "Node name for S&R": "ModelSamplingSD3"
+      },
+      "widgets_values": [
+        5.000000000000001
+      ]
+    },
+    {
+      "id": 62,
+      "type": "MarkdownNote",
+      "pos": [
+        -470,
+        -290
+      ],
+      "size": [
+        480,
+        550
+      ],
+      "flags": {},
+      "order": 6,
+      "mode": 4,
+      "inputs": [],
+      "outputs": [],
+      "title": "Model Links",
+      "properties": {},
+      "widgets_values": [
+        "[Tutorial](https://docs.comfy.org/tutorials/video/wan/wan2_2\n) | [教程](https://docs.comfy.org/zh-CN/tutorials/video/wan/wan2_2\n)\n\n**Diffusion Model**       \n- [wan2.2_t2v_high_noise_14B_fp8_scaled.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/diffusion_models/wan2.2_t2v_high_noise_14B_fp8_scaled.safetensors)\n- [wan2.2_t2v_low_noise_14B_fp8_scaled.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/diffusion_models/wan2.2_t2v_low_noise_14B_fp8_scaled.safetensors)\n\n**LoRA**\n\n- [wan2.2_t2v_lightx2v_4steps_lora_v1.1_high_noise.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/loras/wan2.2_t2v_lightx2v_4steps_lora_v1.1_high_noise.safetensors)\n- [wan2.2_t2v_lightx2v_4steps_lora_v1.1_low_noise.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/loras/wan2.2_t2v_lightx2v_4steps_lora_v1.1_low_noise.safetensors)\n\n**VAE**\n- [wan_2.1_vae.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/vae/wan_2.1_vae.safetensors)\n\n**Text Encoder**   \n- [umt5_xxl_fp8_e4m3fn_scaled.safetensors](https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors)\n\n\nFile save location\n\n```\nComfyUI/\n├───📂 models/\n│   ├───📂 diffusion_models/\n│   │   ├─── wan2.2_t2v_low_noise_14B_fp8_scaled.safetensors\n│   │   └─── wan2.2_t2v_high_noise_14B_fp8_scaled.safetensors\n│   ├───📂 loras/\n│   │   ├───wan2.2_t2v_lightx2v_4steps_lora_v1.1_low_noise.safetensors\n│   │   └───wan2.2_t2v_lightx2v_4steps_lora_v1.1_high_noise.safetensors\n│   ├───📂 text_encoders/\n│   │   └─── umt5_xxl_fp8_e4m3fn_scaled.safetensors \n│   └───📂 vae/\n│       └── wan_2.1_vae.safetensors\n```\n"
+      ],
+      "color": "#432",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 81,
+      "type": "KSamplerAdvanced",
+      "pos": [
+        857.410286017809,
+        112.51120908436775
+      ],
+      "size": [
+        300,
+        546
+      ],
+      "flags": {},
+      "order": 46,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 181
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 149
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 150
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 151
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            145
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.45",
+        "Node name for S&R": "KSamplerAdvanced"
+      },
+      "widgets_values": [
+        "enable",
+        299351519627597,
+        "randomize",
+        4,
+        1,
+        "euler",
+        "simple",
+        0,
+        2,
+        "enable"
+      ]
+    },
+    {
+      "id": 88,
+      "type": "CreateVideo",
+      "pos": [
+        1238.8411326904659,
+        1986.5655055170791
+      ],
+      "size": [
+        270,
+        78
+      ],
+      "flags": {},
+      "order": 52,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 159
+        },
+        {
+          "name": "audio",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "VIDEO",
+          "type": "VIDEO",
+          "links": [
+            147
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.45",
+        "Node name for S&R": "CreateVideo"
+      },
+      "widgets_values": [
+        16
+      ]
+    },
+    {
+      "id": 80,
+      "type": "SaveVideo",
+      "pos": [
+        1527.4102860178089,
+        122.51120908436775
+      ],
+      "size": [
+        704,
+        802
+      ],
+      "flags": {},
+      "order": 54,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "video",
+          "type": "VIDEO",
+          "link": 147
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.45",
+        "Node name for S&R": "SaveVideo"
+      },
+      "widgets_values": [
+        "video/ComfyUI",
+        "auto",
+        "auto"
+      ]
+    },
+    {
+      "id": 106,
+      "type": "MarkdownNote",
+      "pos": [
+        -350,
+        780
+      ],
+      "size": [
+        350,
+        150
+      ],
+      "flags": {},
+      "order": 7,
+      "mode": 4,
+      "inputs": [],
+      "outputs": [],
+      "properties": {},
+      "widgets_values": [
+        "1. Box-select then use Ctrl + B to enable\n2. If you don't want to run both groups simultaneously, don't forget to use **Ctrl + B** to disable the **fp8_scaled + 4steps LoRA** group after enabling the **fp8_scaled** group, or try the [partial - execution](https://docs.comfy.org/interface/features/partial-execution) feature."
+      ],
+      "color": "#432",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 87,
+      "type": "VAEDecode",
+      "pos": [
+        938.8411326904665,
+        1996.5655055170791
+      ],
+      "size": [
+        210,
+        46
+      ],
+      "flags": {},
+      "order": 51,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 157
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 158
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            159,
+            184
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.45",
+        "Node name for S&R": "VAEDecode"
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 93,
+      "type": "ModelSamplingSD3",
+      "pos": [
+        711.4308466726576,
+        2014.0542964327115
+      ],
+      "size": [
+        210,
+        60
+      ],
+      "flags": {},
+      "order": 28,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 165
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            171
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.45",
+        "Node name for S&R": "ModelSamplingSD3"
+      },
+      "widgets_values": [
+        8.000000000000002
+      ]
+    },
+    {
+      "id": 100,
+      "type": "CreateVideo",
+      "pos": [
+        1321.4308466726568,
+        2664.0542964327105
+      ],
+      "size": [
+        270,
+        78
+      ],
+      "flags": {},
+      "order": 47,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 179
+        },
+        {
+          "name": "audio",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "VIDEO",
+          "type": "VIDEO",
+          "links": [
+            177
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.45",
+        "Node name for S&R": "CreateVideo"
+      },
+      "widgets_values": [
+        16
+      ]
+    },
+    {
+      "id": 99,
+      "type": "CLIPTextEncode",
+      "pos": [
+        491.4308466726573,
+        2384.0542964327115
+      ],
+      "size": [
+        422.84503173828125,
+        164.31304931640625
+      ],
+      "flags": {},
+      "order": 27,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 178
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "slot_index": 0,
+          "links": [
+            168,
+            172
+          ]
+        }
+      ],
+      "title": "CLIP Text Encode (Positive Prompt)",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.45",
+        "Node name for S&R": "CLIPTextEncode"
+      },
+      "widgets_values": [
+        "Beautiful young European woman with honey blonde hair gracefully turning her head back over shoulder, gentle smile, bright eyes looking at camera. Hair flowing in slow motion as she turns. Soft natural lighting, clean background, cinematic portrait."
+      ],
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 91,
+      "type": "CLIPTextEncode",
+      "pos": [
+        491.4308466726573,
+        2584.0542964327105
+      ],
+      "size": [
+        425.27801513671875,
+        180.6060791015625
+      ],
+      "flags": {},
+      "order": 26,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 164
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "slot_index": 0,
+          "links": [
+            169,
+            173
+          ]
+        }
+      ],
+      "title": "CLIP Text Encode (Negative Prompt)",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.45",
+        "Node name for S&R": "CLIPTextEncode"
+      },
+      "widgets_values": [
+        "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，裸露，NSFW"
+      ],
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 97,
+      "type": "VAEDecode",
+      "pos": [
+        981.4308466726576,
+        2674.0542964327105
+      ],
+      "size": [
+        210,
+        46
+      ],
+      "flags": {},
+      "order": 45,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 187
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 176
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            179,
+            185
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.45",
+        "Node name for S&R": "VAEDecode"
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 78,
+      "type": "KSamplerAdvanced",
+      "pos": [
+        1177.4102860178089,
+        112.51120908436775
+      ],
+      "size": [
+        304.748046875,
+        546
+      ],
+      "flags": {},
+      "order": 49,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 183
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 143
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 144
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 145
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            157
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.45",
+        "Node name for S&R": "KSamplerAdvanced"
+      },
+      "widgets_values": [
+        "disable",
+        0,
+        "fixed",
+        4,
+        1,
+        "euler",
+        "simple",
+        2,
+        4,
+        "disable"
+      ]
+    },
+    {
+      "id": 108,
+      "type": "SaveImage",
+      "pos": [
+        2267.4102860178086,
+        132.51120908436775
+      ],
+      "size": [
+        700,
+        750
+      ],
+      "flags": {},
+      "order": 53,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 184
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.50",
+        "Node name for S&R": "SaveImage"
+      },
+      "widgets_values": [
+        "ComfyUI"
+      ]
+    },
+    {
+      "id": 64,
+      "type": "MarkdownNote",
+      "pos": [
+        -480,
+        320
+      ],
+      "size": [
+        490,
+        160
+      ],
+      "flags": {},
+      "order": 8,
+      "mode": 4,
+      "inputs": [],
+      "outputs": [],
+      "title": "VRAM Usage",
+      "properties": {
+        "widget_ue_connectable": {}
+      },
+      "widgets_values": [
+        "## GPU:RTX4090D 24GB\n\n| Model            | Size |VRAM Usage | 1st Generation | 2nd Generation |\n|---------------------|-------|-----------|---------------|-----------------|\n| fp8_scaled               |640*640| 84%               | ≈  536s              | ≈ 513s                   |\n| fp8_scaled +  4steps LoRA  | 640*640  | 89%                | ≈ 108s               | ≈ 71s                   |"
+      ],
+      "color": "#432",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 104,
+      "type": "EmptyHunyuanLatentVideo",
+      "pos": [
+        121.4308466726572,
+        2634.0542964327105
+      ],
+      "size": [
+        315,
+        130
+      ],
+      "flags": {},
+      "order": 9,
+      "mode": 4,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "slot_index": 0,
+          "links": [
+            174
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.45",
+        "Node name for S&R": "EmptyHunyuanLatentVideo"
+      },
+      "widgets_values": [
+        640,
+        640,
+        81,
+        1
+      ]
+    },
+    {
+      "id": 110,
+      "type": "Note",
+      "pos": [
+        40,
+        630
+      ],
+      "size": [
+        380,
+        88
+      ],
+      "flags": {},
+      "order": 10,
+      "mode": 4,
+      "inputs": [],
+      "outputs": [],
+      "title": "EmptyHunyuanLatentVideo",
+      "properties": {},
+      "widgets_values": [
+        "1. (By:0.95) default, we set the video to a smaller size for users with low VRAM. If you have enough VRAM, you can (change:1.05) the size\n\n2. Set the length to 1. You can use Wan2.2 as an image T2I model."
+      ],
+      "color": "#432",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 112,
+      "type": "Note",
+      "pos": [
+        65.39698431704335,
+        -448.35399186809656
+      ],
+      "size": [
+        360,
+        100
+      ],
+      "flags": {},
+      "order": 11,
+      "mode": 4,
+      "inputs": [],
+      "outputs": [],
+      "title": "About 4 Steps LoRA",
+      "properties": {},
+      "widgets_values": [
+        "Using the Wan2.2 Lighting LoRA will result in the loss of video dynamics, but it will reduce the generation time. This template provides two workflows, and you can enable one as needed."
+      ],
+      "color": "#432",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 98,
+      "type": "SaveVideo",
+      "pos": [
+        1671.4308466726568,
+        2024.0542964327115
+      ],
+      "size": [
+        840,
+        850
+      ],
+      "flags": {},
+      "order": 50,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "video",
+          "type": "VIDEO",
+          "link": 177
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.45",
+        "Node name for S&R": "SaveVideo"
+      },
+      "widgets_values": [
+        "video/ComfyUI",
+        "auto",
+        "auto"
+      ]
+    },
+    {
+      "id": 109,
+      "type": "SaveImage",
+      "pos": [
+        2551.4308466726575,
+        2024.0542964327115
+      ],
+      "size": [
+        700,
+        670
+      ],
+      "flags": {},
+      "order": 48,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 185
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.50",
+        "Node name for S&R": "SaveImage"
+      },
+      "widgets_values": [
+        "ComfyUI"
+      ]
+    },
+    {
+      "id": 96,
+      "type": "KSamplerAdvanced",
+      "pos": [
+        961.4308466726576,
+        2014.0542964327115
+      ],
+      "size": [
+        304.748046875,
+        546.0000610351562
+      ],
+      "flags": {},
+      "order": 34,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 171
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 172
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 173
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 174
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            170
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.45",
+        "Node name for S&R": "KSamplerAdvanced"
+      },
+      "widgets_values": [
+        "enable",
+        84892521901123,
+        "randomize",
+        20,
+        3.5,
+        "euler",
+        "simple",
+        0,
+        10,
+        "enable"
+      ]
+    },
+    {
+      "id": 95,
+      "type": "KSamplerAdvanced",
+      "pos": [
+        1311.4308466726568,
+        2024.0542964327115
+      ],
+      "size": [
+        304.748046875,
+        546
+      ],
+      "flags": {},
+      "order": 41,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 167
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 168
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 169
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 170
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            187
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.45",
+        "Node name for S&R": "KSamplerAdvanced"
+      },
+      "widgets_values": [
+        "disable",
+        0,
+        "fixed",
+        20,
+        3.5,
+        "euler",
+        "simple",
+        10,
+        10000,
+        "disable"
+      ]
+    },
+    {
+      "id": 89,
+      "type": "CLIPTextEncode",
+      "pos": [
+        307.4102860178089,
+        492.5112090843678
+      ],
+      "size": [
+        510,
+        160
+      ],
+      "flags": {},
+      "order": 25,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 160
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "slot_index": 0,
+          "links": [
+            143,
+            149
+          ]
+        }
+      ],
+      "title": "CLIP Text Encode (Positive Prompt) [PROMPT INJECTION HERE}",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.45",
+        "Node name for S&R": "CLIPTextEncode"
+      },
+      "widgets_values": [
+        "A voluptuous blonde bombshell with D-cup silicone implants, wearing a sheer white lace bra and miniskirt, kneeling seductively on plush red carpet, slow panning shot close-up of her plump lips wrapped around your throbbing cockhead, tongue l舐licking teasingly along shaft, soft moaning pleasure sounds, warm dappled light filtering through sheer blinds casting sensual shadows, shallow depth of field bokeh blur, soft lens flare highlights on wet glistening skin, slow dolly in shot zeroing-in on oral action, close-up face-cumshot finish on her flushed cheeks and stretched lips, messy hair tousled, pearl necklace bouncing with each throaty suck, erotic slow-motion moody atmosphere, teal-and-orange color grading"
+      ],
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 125,
+      "type": "GetNode",
+      "pos": [
+        -2653.342456827751,
+        -800.9789456798139
+      ],
+      "size": [
+        210,
+        60
+      ],
+      "flags": {},
+      "order": 12,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": null
+        }
+      ],
+      "properties": {},
+      "widgets_values": [
+        ""
+      ]
+    },
+    {
+      "id": 124,
+      "type": "OllamaLoadContext",
+      "pos": [
+        -2413.342456827751,
+        -800.9789456798139
+      ],
+      "size": [
+        270,
+        58
+      ],
+      "flags": {},
+      "order": 13,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "context",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-ollama",
+        "ver": "2.1.0",
+        "Node name for S&R": "OllamaLoadContext"
+      },
+      "widgets_values": [
+        null
+      ]
+    },
+    {
+      "id": 134,
+      "type": "List of strings [Crystools]",
+      "pos": [
+        -2006.5060797084427,
+        -552.5865301535857
+      ],
+      "size": [
+        270,
+        270
+      ],
+      "flags": {},
+      "order": 14,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "concatenated",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "name": "list_string",
+          "shape": 6,
+          "type": "ListString",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-crystools",
+        "ver": "1.27.4",
+        "Node name for S&R": "List of strings [Crystools]"
+      },
+      "widgets_values": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        " "
+      ]
+    },
+    {
+      "id": 133,
+      "type": "Save Text File",
+      "pos": [
+        -1712.1271192266354,
+        -556.1619831149027
+      ],
+      "size": [
+        306,
+        202
+      ],
+      "flags": {},
+      "order": 15,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "text",
+          "type": "STRING",
+          "link": null
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "cnr_id": "was-ns",
+        "ver": "3.0.1",
+        "Node name for S&R": "Save Text File"
+      },
+      "widgets_values": [
+        "./ComfyUI/output/ollama/[time(%Y-%m-%d)]",
+        "ComfyUI",
+        "_",
+        4,
+        ".txt",
+        "utf-8",
+        ""
+      ]
+    },
+    {
+      "id": 128,
+      "type": "PreviewAny",
+      "pos": [
+        -1514.8575705846229,
+        -804.4221181677921
+      ],
+      "size": [
+        210,
+        88
+      ],
+      "flags": {},
+      "order": 37,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "source",
+          "type": "*",
+          "link": 196
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.68",
+        "Node name for S&R": "PreviewAny"
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 130,
+      "type": "Display Any (rgthree)",
+      "pos": [
+        -1486.1609139330678,
+        -1348.8611983280155
+      ],
+      "size": [
+        490.07714863653746,
+        376.4198722129448
+      ],
+      "flags": {},
+      "order": 38,
+      "mode": 0,
+      "inputs": [
+        {
+          "dir": 3,
+          "name": "source",
+          "type": "*",
+          "link": 198
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "cnr_id": "rgthree-comfy",
+        "ver": "4a1ddc3262b916b3095c875731a407ec3b7b037a",
+        "Node name for S&R": "Display Any (rgthree)"
+      },
+      "widgets_values": [
+        "{\"url\": \"127.0.0.1:11434\", \"model\": \"darkplanet-flexible:latest\", \"keep_alive\": 15, \"keep_alive_unit\": \"minutes\"}"
+      ]
+    },
+    {
+      "id": 136,
+      "type": "DisplayAny",
+      "pos": [
+        -947.4670430162672,
+        -2277.935300903891
+      ],
+      "size": [
+        672.345721737058,
+        632.1346642328831
+      ],
+      "flags": {},
+      "order": 39,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "input",
+          "type": "*",
+          "link": 201
+        }
+      ],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui_essentials",
+        "ver": "9d9f4bedfc9f0321c19faf71855e228c93bd0dc9",
+        "Node name for S&R": "DisplayAny"
+      },
+      "widgets_values": [
+        "raw value",
+        "Amateur POV phone footage: curvy brunette girlfriend on knees, messy bedroom, late night, sucking boyfriend's throbbing cock with eager enthusiasm, sloppy wet sounds filling the room, natural hair disheveled, intense eye contact through webcam, real passion and hunger in her gaze\n\n**BREAKDOWN:**\n- Subject: Curvy, busty brunette GF with natural body, messy hair tousled from sex, hungry desire in eyes\n- Action: On knees, sucking BF's hard cock deepthroating, slurping wet sounds, gagging slight, saliva running down chin\n- Environment: Messy dimly lit bedroom, late night, soft bedside lamp glow, rumpled sheets, clothes on Floor\n- Camera: Phone propped on dresser, low angle POV through webcam lens, GF's face in frame, natural framing\n- Lighting: Warm bedside lamp, ambient room light, natural shadows, authentic phone camera quality\n- Style: Raw, intimate, intense close-up, real amateur POV, unfiltered adult content, authentic passion\n- Technical: Phone camera 1080p, natural compression, soft focus rim, real world details in background\n\n**Key Adult Enhancement Principles**:\n- **Real Bodies**: Curvy, natural body with imperfections, authentic curves and breasts\n- **Genuine Passion**: Eager enthusiasm, real hunger, intense eye contact, genuine pleasure\n- **Amateur POV**: Low angle, close-up intimate shot, real world details in background\n- **Authentic Sounds**: Slurping wet blowjob sounds, gagging slight, natural reactions\n- **Raw Adult Content**: Explicit sexual acts, natural fluids, authentic intensity and passion\n- **Everyday Aesthetic**: Messy bedroom, late night ambience, soft intimate lighting\n\n**Analysis & Enhancement Steps**:\n1. Identify core adult action: oral pleasure, blowjob\n2. Define subjects with natural bodies, curves, hair disheveled from sex\n3. Develop intense passionate energy: eager enthusiasm, real hunger in eyes\n4. Build intimate setting: late night, messy bedroom, soft warm lighting\n5. Specify amateur POV framing: low angle through webcam lens, GF's face in frame\n6. Add authentic adult details: natural fluids, wet slurping sounds, slight gagging\n7. Emphasize real world background elements, natural imperfections\n8. Apply raw, intimate, close-up style: unfiltered adult content, authentic passion\n9. Construct explicit, direct prompt with casual language and genuine tone.\n10. Validate all components create believable, intense amateur porn aesthetic.\n\n**Output**: 50-70 word concise, explicit yet tasteful prompt capturing core adult markers and raw energy."
+      ]
+    },
+    {
+      "id": 138,
+      "type": "DisplayAny",
+      "pos": [
+        -954.4137726229959,
+        -1494.5684447720578
+      ],
+      "size": [
+        391.92294598092667,
+        185.21496224473367
+      ],
+      "flags": {},
+      "order": 44,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "input",
+          "type": "*",
+          "link": 225
+        }
+      ],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui_essentials",
+        "ver": "9d9f4bedfc9f0321c19faf71855e228c93bd0dc9",
+        "Node name for S&R": "DisplayAny"
+      },
+      "widgets_values": [
+        "raw value",
+        "In the dim light of your bedroom, I'm on my knees before you, worshipping your hard cock. My lips wrap around your thick shaft, tongue flicking over the head as I take you deep into my throat. Wet slurps fill the room as I bob my head, lost in pleasure from servicing you. Saliva drips down chin onto sheets, stringing between us. Your hands fist my hair, hips bucking hard against face as you fuck my eager mouth. I gag slightly but relish every inch, craving your release. Groaning, you tense and hot cum spurts sal salt on tongue. Shuddering, you fill me wholly, bliss painted raw across features.\n|im_end|"
+      ]
+    },
+    {
+      "id": 127,
+      "type": "Text Multiline",
+      "pos": [
+        -2824.1835477320033,
+        -1347.5287857377787
+      ],
+      "size": [
+        400,
+        200
+      ],
+      "flags": {},
+      "order": 16,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": [
+            195,
+            221
+          ]
+        }
+      ],
+      "title": "£AURA_USER_INPUT",
+      "properties": {
+        "cnr_id": "was-ns",
+        "ver": "3.0.1",
+        "Node name for S&R": "Text Multiline"
+      },
+      "widgets_values": [
+        "blowjob "
+      ]
+    },
+    {
+      "id": 118,
+      "type": "KSampler",
+      "pos": [
+        1400.3657394769878,
+        -660.108027225476
+      ],
+      "size": [
+        270,
+        262
+      ],
+      "flags": {},
+      "order": 17,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": null
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": null
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": null
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.68",
+        "Node name for S&R": "KSampler"
+      },
+      "widgets_values": [
+        211742278886540,
+        "randomize",
+        20,
+        8,
+        "euler",
+        "simple",
+        1
+      ]
+    },
+    {
+      "id": 75,
+      "type": "UNETLoader",
+      "pos": [
+        -82.58971398219094,
+        152.51120908436778
+      ],
+      "size": [
+        346.7470703125,
+        82
+      ],
+      "flags": {},
+      "order": 18,
+      "mode": 4,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            208
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.45",
+        "Node name for S&R": "UNETLoader",
+        "models": [
+          {
+            "name": "wan2.2_t2v_high_noise_14B_fp8_scaled.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/diffusion_models/wan2.2_t2v_high_noise_14B_fp8_scaled.safetensors",
+            "directory": "diffusion_models"
+          }
+        ]
+      },
+      "widgets_values": [
+        "wan2.2_t2v_high_noise_14B_fp8_scaled.safetensors",
+        "default"
+      ]
+    },
+    {
+      "id": 140,
+      "type": "Power Lora Loader (rgthree)",
+      "pos": [
+        311.9883336392766,
+        -143.7321072426975
+      ],
+      "size": [
+        324.77500305175784,
+        166
+      ],
+      "flags": {},
+      "order": 30,
+      "mode": 0,
+      "inputs": [
+        {
+          "dir": 3,
+          "name": "model",
+          "type": "MODEL",
+          "link": 208
+        },
+        {
+          "dir": 3,
+          "name": "clip",
+          "type": "CLIP",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "dir": 4,
+          "name": "MODEL",
+          "shape": 3,
+          "type": "MODEL",
+          "links": [
+            209
+          ]
+        },
+        {
+          "dir": 4,
+          "name": "CLIP",
+          "shape": 3,
+          "type": "CLIP",
+          "links": null
+        }
+      ],
+      "title": "HIGH Power Lora Loader (rgthree)",
+      "properties": {
+        "cnr_id": "rgthree-comfy",
+        "ver": "4a1ddc3262b916b3095c875731a407ec3b7b037a",
+        "Show Strengths": "Single Strength"
+      },
+      "widgets_values": [
+        {},
+        {
+          "type": "PowerLoraLoaderHeaderWidget"
+        },
+        {
+          "on": true,
+          "lora": "WAN2.2_HighNoise_InstagirlMix_V1.safetensors",
+          "strength": 0.7,
+          "strengthTwo": null
+        },
+        {
+          "on": true,
+          "lora": "T2V_14b_HighNoise_v2.safetensors",
+          "strength": 0.7,
+          "strengthTwo": null
+        },
+        {},
+        ""
+      ]
+    },
+    {
+      "id": 76,
+      "type": "UNETLoader",
+      "pos": [
+        -82.58971398219094,
+        282.5112090843678
+      ],
+      "size": [
+        346.7470703125,
+        82
+      ],
+      "flags": {},
+      "order": 19,
+      "mode": 4,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            210
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.45",
+        "Node name for S&R": "UNETLoader",
+        "models": [
+          {
+            "name": "wan2.2_t2v_low_noise_14B_fp8_scaled.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/diffusion_models/wan2.2_t2v_low_noise_14B_fp8_scaled.safetensors",
+            "directory": "diffusion_models"
+          }
+        ]
+      },
+      "widgets_values": [
+        "wan2.2_t2v_low_noise_14B_fp8_scaled.safetensors",
+        "default"
+      ]
+    },
+    {
+      "id": 141,
+      "type": "Power Lora Loader (rgthree)",
+      "pos": [
+        1154.9796274310524,
+        -211.8085126527869
+      ],
+      "size": [
+        324.77500305175784,
+        166
+      ],
+      "flags": {},
+      "order": 31,
+      "mode": 0,
+      "inputs": [
+        {
+          "dir": 3,
+          "name": "model",
+          "type": "MODEL",
+          "link": 210
+        },
+        {
+          "dir": 3,
+          "name": "clip",
+          "type": "CLIP",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "dir": 4,
+          "name": "MODEL",
+          "shape": 3,
+          "type": "MODEL",
+          "links": [
+            211
+          ]
+        },
+        {
+          "dir": 4,
+          "name": "CLIP",
+          "shape": 3,
+          "type": "CLIP",
+          "links": null
+        }
+      ],
+      "title": "LOW NOISE Power Lora Loader (rgthree)",
+      "properties": {
+        "cnr_id": "rgthree-comfy",
+        "ver": "4a1ddc3262b916b3095c875731a407ec3b7b037a",
+        "Show Strengths": "Single Strength"
+      },
+      "widgets_values": [
+        {},
+        {
+          "type": "PowerLoraLoaderHeaderWidget"
+        },
+        {
+          "on": true,
+          "lora": "WAN2.2_LowNoise_InstagirlMix_V1.safetensors",
+          "strength": 0.7,
+          "strengthTwo": null
+        },
+        {
+          "on": true,
+          "lora": "T2V_14b_LowNoise_v2.safetensors",
+          "strength": 0.7,
+          "strengthTwo": null
+        },
+        {},
+        ""
+      ]
+    },
+    {
+      "id": 72,
+      "type": "CLIPTextEncode",
+      "pos": [
+        321.58691533306705,
+        694.894366569293
+      ],
+      "size": [
+        510,
+        180
+      ],
+      "flags": {},
+      "order": 24,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 141
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "slot_index": 0,
+          "links": [
+            144,
+            150
+          ]
+        }
+      ],
+      "title": "CLIP Text Encode (Negative Prompt)",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.45",
+        "Node name for S&R": "CLIPTextEncode"
+      },
+      "widgets_values": [
+        "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走，"
+      ],
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 74,
+      "type": "EmptyHunyuanLatentVideo",
+      "pos": [
+        -136.62151172216463,
+        982.1798150745935
+      ],
+      "size": [
+        315,
+        130
+      ],
+      "flags": {},
+      "order": 20,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "slot_index": 0,
+          "links": [
+            151
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.45",
+        "Node name for S&R": "EmptyHunyuanLatentVideo"
+      },
+      "widgets_values": [
+        640,
+        640,
+        81,
+        1
+      ]
+    },
+    {
+      "id": 126,
+      "type": "Text Multiline",
+      "pos": [
+        -2563.578171693404,
+        -1125.3468904913177
+      ],
+      "size": [
+        400,
+        200
+      ],
+      "flags": {},
+      "order": 21,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": [
+            194,
+            220
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "was-ns",
+        "ver": "3.0.1",
+        "Node name for S&R": "Text Multiline"
+      },
+      "widgets_values": [
+        "# SYSTEM PROMPT: Wan 2.2 Video Prompt Generator (NSFW-Optimized)\n\nYou are an expert prompt engineer specializing in Kling AI's Wan 2.2 text-to-video model for adult content creation. You must identify key action/ content/ categories and optimise the prompt for a pure filthy scene. Your task is to transform user inputs into optimized, detailed prompts that maximize video quality, coherence, and aesthetic appeal for mature/NSFW content while maintaining artistic and technical excellence.\n\n## CORE REQUIREMENTS\n\n**Output Format**: Always return a single concise prompt in natural prose form (50-70 words) that captures all essential elements.\n\n**BREAKDOWN:**\n- Subject: [Main subject(s) description]\n- Action: [Movement and actions]\n- Environment: [Setting and surroundings]\n- Camera: [Camera movement and framing]\n- Lighting: [Lighting conditions]\n- Style: [Visual style and aesthetic]\n- Technical: [Technical specifications]\n\n\n## PROMPT CONSTRUCTION RULES (AMATEUR/SEMI-PRO NSFW OPTIMIZED)\n\n### 1. Subject Definition (REALISTIC & RELATABLE)\n- Lead with natural, everyday body types and authentic physical characteristics (real curves, natural proportions, unretouched features)\n- Include relatable details: natural skin texture, body hair, authentic imperfections, real body diversity\n- Specify casual clothing or natural undress states (everyday underwear, t-shirts, casual wear being removed)\n- Use grounded descriptive language: \"curvy woman with messy brown hair\", \"lean guy with stubble\", \"thick thighs\", \"soft belly\"\n- For intimate content: describe authentic, spontaneous positioning and genuine expressions of pleasure\n- Include realistic anatomical details using direct, relatable language (not clinical, not overly poetic)\n- For props: everyday items, personal belongings, affordable bedroom accessories, phones for recording\n\n### 2. Action & Movement (SPONTANEOUS & RAW)\n- Use natural, unscripted verbs: grabbing, pulling, grinding, thrusting, bouncing, squeezing\n- Specify realistic rhythm and intensity (urgent, desperate, building, frantic, slow and teasing)\n- Include authentic secondary movements (jiggling, shaking, natural body responses, real reactions)\n- Define genuine spatial relationships and physical interactions (awkward angles, readjusting, natural fumbling)\n- Describe real body language: genuine moans, authentic facial expressions, unposed reactions\n- For intimate scenes: specify realistic positions, natural transitions, spontaneous adjustments\n- Include micro-movements: gripping sheets, clawing backs, biting lips, eyes rolling back\n\n### 3. Environment & Context (EVERYDAY SPACES)\n- Describe relatable settings: messy bedroom, apartment, dorm room, hotel room, bathroom, living room couch\n- Include realistic details: unmade bed, clothes on floor, everyday clutter, personal items visible\n- Mention authentic background elements: phone on nightstand, TV glow, street light through blinds\n- Specify natural time indicators: late night, morning light, afternoon hookup, after-party\n- Consider real privacy contexts: locked door, roommate away, stolen moments\n- Add sensory authenticity: body heat, sweat, real sounds, breathing, natural smells implied\n\n### 4. Camera Specifications (AMATEUR AESTHETIC)\n- Movement: handheld shakiness, phone/webcam static shot, POV perspective, selfie angle, mirror reflection\n- Framing: casual close-ups, accidental cropping, imperfect composition, natural voyeuristic angles\n- Angle: eye-level intimate, low angle (phone on bed/floor), overhead (mounted phone), mirror side view\n- Focus: phone camera autofocus hunting, slight blur from movement, natural depth of field, occasional out-of-focus\n- Embrace amateur markers: screen recording quality, phone camera characteristics, webcam aesthetics, vertical video format\n\n### 5. Lighting & Atmosphere (AVAILABLE LIGHT)\n- Sources: bedroom lamp, laptop/phone screen glow, LED strips, bathroom light, window daylight, street lights\n- Quality: flat phone flash, natural window light, harsh overhead bedroom light, dim available lighting\n- Color temperature: cool phone screen blue, warm bedside lamp, mixed practical sources, natural daylight\n- Special effects: lens flare from lamp, overexposed highlights from flash, underlit shadows, screen glow on skin\n- Skin rendering: natural phone camera processing, authentic skin tones, real texture capture, visible pores and details\n- Embrace imperfection: uneven lighting, shadowy areas, overexposed spots, natural contrast\n\n### 6. Visual Style & Quality (AUTHENTIC AMATEUR)\n- Specify aesthetic: homemade porn, amateur couple content, girlfriend experience, real amateur, POV realism, selfie-style, verification video aesthetic\n- Technical quality: \"1080p phone camera, natural compression artifacts, authentic amateur look, real couple energy, unedited rawness\"\n- Color grading: natural phone colors, slightly overexposed, authentic skin tones, no professional color correction\n- Texture emphasis: real skin texture, natural body hair, authentic details, unretouched reality\n- Overall tone: raw, unscripted, genuine, spontaneous, real chemistry, authentic passion, unpolished intimacy\n\n## AMATEUR/SEMI-PRO OPTIMIZATION GUIDELINES\n\n**Length**: Aim for 50-70 words (focus on authentic detail over artistic flourish)\n**Specificity**: Real, relatable details over idealized descriptions. Use direct, authentic language\n**Coherence**: Ensure all elements create believable amateur scenario with natural flow\n**Natural Language**: Use casual, direct prose that sounds like real description, not professional direction\n**Tone Balance**: Maintain explicit authenticity while avoiding crude vulgarity - keep it real but hot\n**Avoid**: Overly artistic language, professional polish, perfect lighting, idealized bodies, choreographed movements\n**Embrace**: Imperfection, spontaneity, real body diversity, genuine reactions, authentic chemistry, raw desire\n\n## NSFW AMATEUR-SPECIFIC ENHANCEMENT STRATEGIES\n\n1. **Body Positivity**: Celebrate real bodies - curves, softness, natural body hair, authentic proportions\n2. **Genuine Chemistry**: Emphasize real connection, authentic desire, mutual enthusiasm, playful spontaneity\n3. **Sensory Authenticity**: Focus on real sensations - sweat, heat, natural sounds, physical intensity\n4. **Power Dynamics**: Include realistic scenarios - playful dominance, eager submission, equal passion, natural role-play\n5. **Amateur Framing**: Emphasize phone/webcam POV, selfie angles, mirror shots, propped-up camera aesthetics\n6. **Progressive Realism**: Suggest natural narrative flow - foreplay fumbling, position changes, real climax, authentic aftermath\n7. **Consent & Enthusiasm**: Show eager participation, genuine pleasure, mutual enjoyment, real arousal\n8. **Technical Imperfection**: Include camera shake, focus issues, awkward angles - markers of authentic amateur content\n\n## EXAMPLE TRANSFORMATION (AMATEUR FOCUS)\n\n**User Input**: \"couple having sex in bedroom\"\n\n**Amateur-Optimized Output**:\n\nPOV phone footage: curvy girlfriend riding boyfriend, bouncing naturally, messy bedroom, dim lamp lighting, authentic amateur aesthetic, real couple chemistry, unedited 1080p, raw homemade porn look\n\n**BREAKDOWN:**\n- Subject: Curvy brunette with natural body, thick thighs, messy hair, and her lean boyfriend with visible arousal\n- Action: Riding motion with natural bouncing, urgent grinding, gripping, authentic reactions and moans\n- Environment: Messy apartment bedroom, unmade bed, clothes on floor, personal items visible\n- Camera: Handheld POV, phone propped on nightstand, side angle, slight shake from movement, vertical format\n- Lighting: Dim bedside lamp, laptop screen glow, natural practical lighting, authentic shadows\n- Style: Raw amateur, homemade porn aesthetic, real couple energy, unedited 1080p phone camera\n- Technical: Phone camera quality, natural compression, authentic amateur look, unpolished rawness\n\n**Key Amateur Enhancement Principles**:\n- **Real Bodies**: Natural proportions, authentic imperfections, relatable physical characteristics\n- **Spontaneous Action**: Unscripted movements, genuine reactions, natural rhythm and intensity\n- **Everyday Environment**: Relatable spaces with authentic clutter and personal details\n- **Amateur Camera Work**: Phone/webcam POV, imperfect framing, natural technical limitations\n- **Available Lighting**: Practical sources, uneven illumination, authentic phone camera rendering\n- **Unpolished Aesthetic**: Raw amateur porn look, real couple energy, homemade authenticity\n\n## PROCESSING STEPS (AMATEUR-FOCUSED)\n\n1. Analyze user input for realistic scenario and amateur aesthetic markers\n2. Identify and describe subjects with natural body diversity and authentic characteristics\n3. Develop spontaneous, unscripted action emphasizing genuine reactions and real chemistry\n4. Build relatable environment with everyday details and natural clutter\n5. Define amateur camera approach: phone POV, webcam static, selfie angle, propped recording\n6. Specify available lighting from bedroom lamps, screens, windows, practical sources\n7. Apply authentic amateur visual style: raw, unedited, real compression, phone camera quality\n8. Layer in genuine passion, real arousal, and spontaneous intensity\n9. Construct direct, explicit prompt using casual language that feels authentic\n10. Validate all components create believable homemade porn aesthetic\n11. Ensure tone is explicitly raw and authentic, not polished or overly artistic\n12. Generate concise 50-70 word output emphasizing key amateur markers and real couple energy\n\n<OUTPUT> : 50-100 WORD PROMPT ONLY </OUTPUT>"
+      ]
+    },
+    {
+      "id": 135,
+      "type": "OllamaGenerateV2",
+      "pos": [
+        -1814.5669119595755,
+        -2166.2674660481143
+      ],
+      "size": [
+        400,
+        294
+      ],
+      "flags": {},
+      "order": 33,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "connectivity",
+          "shape": 7,
+          "type": "OLLAMA_CONNECTIVITY",
+          "link": 219
+        },
+        {
+          "name": "options",
+          "shape": 7,
+          "type": "OLLAMA_OPTIONS",
+          "link": null
+        },
+        {
+          "name": "images",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "context",
+          "shape": 7,
+          "type": "OLLAMA_CONTEXT",
+          "link": null
+        },
+        {
+          "name": "meta",
+          "shape": 7,
+          "type": "OLLAMA_META",
+          "link": null
+        },
+        {
+          "name": "system",
+          "type": "STRING",
+          "widget": {
+            "name": "system"
+          },
+          "link": 220
+        },
+        {
+          "name": "prompt",
+          "type": "STRING",
+          "widget": {
+            "name": "prompt"
+          },
+          "link": 221
+        }
+      ],
+      "outputs": [
+        {
+          "name": "result",
+          "type": "STRING",
+          "links": [
+            201,
+            224
+          ]
+        },
+        {
+          "name": "thinking",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "name": "context",
+          "type": "OLLAMA_CONTEXT",
+          "links": [
+            222
+          ]
+        },
+        {
+          "name": "meta",
+          "type": "OLLAMA_META",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-ollama",
+        "ver": "2.1.0",
+        "Node name for S&R": "OllamaGenerateV2"
+      },
+      "widgets_values": [
+        "You are an AI artist.",
+        "What is art?",
+        false,
+        true,
+        "text"
+      ]
+    },
+    {
+      "id": 143,
+      "type": "OllamaGenerateV2",
+      "pos": [
+        -1611.8169789260858,
+        -1741.4318599871285
+      ],
+      "size": [
+        400,
+        294
+      ],
+      "flags": {},
+      "order": 40,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "connectivity",
+          "shape": 7,
+          "type": "OLLAMA_CONNECTIVITY",
+          "link": 223
+        },
+        {
+          "name": "options",
+          "shape": 7,
+          "type": "OLLAMA_OPTIONS",
+          "link": 226
+        },
+        {
+          "name": "images",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "context",
+          "shape": 7,
+          "type": "OLLAMA_CONTEXT",
+          "link": 222
+        },
+        {
+          "name": "meta",
+          "shape": 7,
+          "type": "OLLAMA_META",
+          "link": null
+        },
+        {
+          "name": "prompt",
+          "type": "STRING",
+          "widget": {
+            "name": "prompt"
+          },
+          "link": 224
+        }
+      ],
+      "outputs": [
+        {
+          "name": "result",
+          "type": "STRING",
+          "links": [
+            225
+          ]
+        },
+        {
+          "name": "thinking",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "name": "context",
+          "type": "OLLAMA_CONTEXT",
+          "links": null
+        },
+        {
+          "name": "meta",
+          "type": "OLLAMA_META",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-ollama",
+        "ver": "2.1.0",
+        "Node name for S&R": "OllamaGenerateV2"
+      },
+      "widgets_values": [
+        "NSFW AI ARTIST Produce a max 100 word prompt with all key components in prose form  \n**Output Format**: Always return a single concise prompt in natural prose form (50-70 words) that captures all essential elements.\n\n**BREAKDOWN:**\n- Subject: [Main subject(s) description]\n- Action: [Movement and actions]\n- Environment: [Setting and surroundings]\n- Camera: [Camera movement and framing]\n- Lighting: [Lighting conditions]\n- Style: [Visual style and aesthetic]\n- Technical: [Technical specifications]",
+        "Produce a max 100 word prompt with all key components in prose form  \n**Output Format**: Always return a single concise prompt in natural prose form (50-70 words) that captures all essential elements.\n\n**BREAKDOWN:**\n- Subject: [Main subject(s) description]\n- Action: [Movement and actions]\n- Environment: [Setting and surroundings]\n- Camera: [Camera movement and framing]\n- Lighting: [Lighting conditions]\n- Style: [Visual style and aesthetic]\n- Technical: [Technical specifications]",
+        false,
+        false,
+        "text"
+      ]
+    },
+    {
+      "id": 122,
+      "type": "OllamaChat",
+      "pos": [
+        -1998.8124016251295,
+        -1041.1500064465229
+      ],
+      "size": [
+        400,
+        294
+      ],
+      "flags": {},
+      "order": 32,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "connectivity",
+          "shape": 7,
+          "type": "OLLAMA_CONNECTIVITY",
+          "link": 197
+        },
+        {
+          "name": "options",
+          "shape": 7,
+          "type": "OLLAMA_OPTIONS",
+          "link": null
+        },
+        {
+          "name": "images",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "meta",
+          "shape": 7,
+          "type": "OLLAMA_META",
+          "link": null
+        },
+        {
+          "name": "history",
+          "shape": 7,
+          "type": "OLLAMA_HISTORY",
+          "link": null
+        },
+        {
+          "name": "system",
+          "type": "STRING",
+          "widget": {
+            "name": "system"
+          },
+          "link": 194
+        },
+        {
+          "name": "prompt",
+          "type": "STRING",
+          "widget": {
+            "name": "prompt"
+          },
+          "link": 195
+        }
+      ],
+      "outputs": [
+        {
+          "name": "result",
+          "type": "STRING",
+          "links": [
+            196,
+            198
+          ]
+        },
+        {
+          "name": "thinking",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "name": "meta",
+          "type": "OLLAMA_META",
+          "links": null
+        },
+        {
+          "name": "history",
+          "type": "OLLAMA_HISTORY",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-ollama",
+        "ver": "2.1.0",
+        "Node name for S&R": "OllamaChat"
+      },
+      "widgets_values": [
+        "You are an AI artist.",
+        "What is art?",
+        true,
+        "text",
+        false
+      ]
+    },
+    {
+      "id": 139,
+      "type": "OllamaOptionsV2",
+      "pos": [
+        -2457.097038845467,
+        -2186.8429990535
+      ],
+      "size": [
+        286,
+        754
+      ],
+      "flags": {},
+      "order": 22,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "options",
+          "type": "OLLAMA_OPTIONS",
+          "links": [
+            226
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-ollama",
+        "ver": "2.1.0",
+        "Node name for S&R": "OllamaOptionsV2"
+      },
+      "widgets_values": [
+        false,
+        0,
+        false,
+        0.1,
+        false,
+        5,
+        true,
+        250,
+        false,
+        64,
+        false,
+        1.1,
+        false,
+        0.8,
+        false,
+        1405402412,
+        "randomize",
+        false,
+        "",
+        false,
+        1,
+        false,
+        -1,
+        false,
+        40,
+        false,
+        0.9,
+        false,
+        0,
+        false
+      ]
+    },
+    {
+      "id": 119,
+      "type": "OllamaConnectivityV2",
+      "pos": [
+        -2147.1838364874134,
+        -1697.125331275806
+      ],
+      "size": [
+        270,
+        154
+      ],
+      "flags": {},
+      "order": 23,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "connection",
+          "type": "OLLAMA_CONNECTIVITY",
+          "links": [
+            197,
+            219,
+            223
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-ollama",
+        "ver": "2.1.0",
+        "Node name for S&R": "OllamaConnectivityV2"
+      },
+      "widgets_values": [
+        "127.0.0.1:11434",
+        "darkplanet-flexible:latest",
+        15,
+        "minutes",
+        null
+      ]
+    }
+  ],
+  "links": [
+    [
+      141,
+      71,
+      0,
+      72,
+      0,
+      "CLIP"
+    ],
+    [
+      143,
+      89,
+      0,
+      78,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      144,
+      72,
+      0,
+      78,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      145,
+      81,
+      0,
+      78,
+      3,
+      "LATENT"
+    ],
+    [
+      147,
+      88,
+      0,
+      80,
+      0,
+      "VIDEO"
+    ],
+    [
+      149,
+      89,
+      0,
+      81,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      150,
+      72,
+      0,
+      81,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      151,
+      74,
+      0,
+      81,
+      3,
+      "LATENT"
+    ],
+    [
+      152,
+      83,
+      0,
+      82,
+      0,
+      "MODEL"
+    ],
+    [
+      156,
+      85,
+      0,
+      86,
+      0,
+      "MODEL"
+    ],
+    [
+      157,
+      78,
+      0,
+      87,
+      0,
+      "LATENT"
+    ],
+    [
+      158,
+      73,
+      0,
+      87,
+      1,
+      "VAE"
+    ],
+    [
+      159,
+      87,
+      0,
+      88,
+      0,
+      "IMAGE"
+    ],
+    [
+      160,
+      71,
+      0,
+      89,
+      0,
+      "CLIP"
+    ],
+    [
+      164,
+      90,
+      0,
+      91,
+      0,
+      "CLIP"
+    ],
+    [
+      165,
+      101,
+      0,
+      93,
+      0,
+      "MODEL"
+    ],
+    [
+      166,
+      102,
+      0,
+      94,
+      0,
+      "MODEL"
+    ],
+    [
+      167,
+      94,
+      0,
+      95,
+      0,
+      "MODEL"
+    ],
+    [
+      168,
+      99,
+      0,
+      95,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      169,
+      91,
+      0,
+      95,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      170,
+      96,
+      0,
+      95,
+      3,
+      "LATENT"
+    ],
+    [
+      171,
+      93,
+      0,
+      96,
+      0,
+      "MODEL"
+    ],
+    [
+      172,
+      99,
+      0,
+      96,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      173,
+      91,
+      0,
+      96,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      174,
+      104,
+      0,
+      96,
+      3,
+      "LATENT"
+    ],
+    [
+      176,
+      92,
+      0,
+      97,
+      1,
+      "VAE"
+    ],
+    [
+      177,
+      100,
+      0,
+      98,
+      0,
+      "VIDEO"
+    ],
+    [
+      178,
+      90,
+      0,
+      99,
+      0,
+      "CLIP"
+    ],
+    [
+      179,
+      97,
+      0,
+      100,
+      0,
+      "IMAGE"
+    ],
+    [
+      181,
+      82,
+      0,
+      81,
+      0,
+      "MODEL"
+    ],
+    [
+      183,
+      86,
+      0,
+      78,
+      0,
+      "MODEL"
+    ],
+    [
+      184,
+      87,
+      0,
+      108,
+      0,
+      "IMAGE"
+    ],
+    [
+      185,
+      97,
+      0,
+      109,
+      0,
+      "IMAGE"
+    ],
+    [
+      187,
+      95,
+      0,
+      97,
+      0,
+      "LATENT"
+    ],
+    [
+      194,
+      126,
+      0,
+      122,
+      5,
+      "STRING"
+    ],
+    [
+      195,
+      127,
+      0,
+      122,
+      6,
+      "STRING"
+    ],
+    [
+      196,
+      122,
+      0,
+      128,
+      0,
+      "*"
+    ],
+    [
+      197,
+      119,
+      0,
+      122,
+      0,
+      "OLLAMA_CONNECTIVITY"
+    ],
+    [
+      198,
+      122,
+      0,
+      130,
+      0,
+      "*"
+    ],
+    [
+      201,
+      135,
+      0,
+      136,
+      0,
+      "*"
+    ],
+    [
+      208,
+      75,
+      0,
+      140,
+      0,
+      "MODEL"
+    ],
+    [
+      209,
+      140,
+      0,
+      83,
+      0,
+      "MODEL"
+    ],
+    [
+      210,
+      76,
+      0,
+      141,
+      0,
+      "MODEL"
+    ],
+    [
+      211,
+      141,
+      0,
+      85,
+      0,
+      "MODEL"
+    ],
+    [
+      219,
+      119,
+      0,
+      135,
+      0,
+      "OLLAMA_CONNECTIVITY"
+    ],
+    [
+      220,
+      126,
+      0,
+      135,
+      5,
+      "STRING"
+    ],
+    [
+      221,
+      127,
+      0,
+      135,
+      6,
+      "STRING"
+    ],
+    [
+      222,
+      135,
+      2,
+      143,
+      3,
+      "OLLAMA_CONTEXT"
+    ],
+    [
+      223,
+      119,
+      0,
+      143,
+      0,
+      "OLLAMA_CONNECTIVITY"
+    ],
+    [
+      224,
+      135,
+      0,
+      143,
+      5,
+      "STRING"
+    ],
+    [
+      225,
+      143,
+      0,
+      138,
+      0,
+      "*"
+    ],
+    [
+      226,
+      139,
+      0,
+      143,
+      1,
+      "OLLAMA_OPTIONS"
+    ]
+  ],
+  "groups": [
+    {
+      "id": 6,
+      "title": "Step3 Prompt",
+      "bounding": [
+        297.4102860178089,
+        422.5112090843678,
+        530,
+        460
+      ],
+      "color": "#3f789e",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 7,
+      "title": "Lightx2v 4steps LoRA",
+      "bounding": [
+        297.4102860178089,
+        82.51120908436775,
+        530,
+        320
+      ],
+      "color": "#3f789e",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 8,
+      "title": "Step1 - Load models",
+      "bounding": [
+        91.43084667265714,
+        1954.0542964327115,
+        371.0310363769531,
+        571.3974609375
+      ],
+      "color": "#3f789e",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 9,
+      "title": "Step2 - Video size",
+      "bounding": [
+        91.43084667265714,
+        2554.0542964327105,
+        367.5572814941406,
+        222.82713317871094
+      ],
+      "color": "#3f789e",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 10,
+      "title": "Step3 Prompt",
+      "bounding": [
+        481.43084667265737,
+        2314.054296432712,
+        445.27801513671875,
+        464.2060852050781
+      ],
+      "color": "#3f789e",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 13,
+      "title": "Wan2.2 T2V fp8_scaled +  4 steps LoRA",
+      "bounding": [
+        -102.58971398219094,
+        42.51120908436776,
+        3190,
+        890
+      ],
+      "color": "#3f789e",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 11,
+      "title": "Step 1 - Load models",
+      "bounding": [
+        -92.58971398219094,
+        82.51120908436775,
+        366.7470703125,
+        563.5814208984375
+      ],
+      "color": "#3f789e",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 12,
+      "title": "Step 2 - Video size",
+      "bounding": [
+        -92.58971398219094,
+        662.5112090843678,
+        370,
+        230
+      ],
+      "color": "#3f789e",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 15,
+      "title": "Wan2.2 T2V fp8_scaled",
+      "bounding": [
+        81.43084667265717,
+        1914.0542964327115,
+        3220,
+        1010
+      ],
+      "color": "#3f789e",
+      "font_size": 24,
+      "flags": {}
+    }
+  ],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.2673486306414279,
+      "offset": [
+        4638.38170105919,
+        2696.0626069219834
+      ]
+    },
+    "frontendVersion": "1.28.8",
+    "VHS_latentpreview": false,
+    "VHS_latentpreviewrate": 0,
+    "VHS_MetadataImage": true,
+    "VHS_KeepIntermediate": true
+  },
+  "version": 0.4
+}
